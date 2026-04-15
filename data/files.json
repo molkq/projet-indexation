@@ -1,0 +1,44 @@
+[
+  {
+    "title": "HTTP Basics",
+    "type": "pdf",
+    "path": "data/pdfs/http_basics.pdf",
+    "description": "HTTP protocol explains how web browsers communicate with servers using requests and responses, including methods like GET and POST."
+  },
+  {
+    "title": "Operating System Architecture",
+    "type": "pdf",
+    "path": "data/pdfs/os_architecture.pdf",
+    "description": "Operating systems manage hardware resources, processes, memory, and provide services through kernel and user space."
+  },
+  {
+    "title": "IoT System Overview",
+    "type": "pdf",
+    "path": "data/pdfs/iot_intro.pdf",
+    "description": "Internet of Things connects sensors, devices and cloud services to collect and analyze real-world data."
+  },
+  {
+    "title": "HTTP Diagram",
+    "type": "image",
+    "path": "data/images/http_diagram.png",
+    "description": "Diagram showing HTTP request response cycle between client and server."
+  },
+  {
+    "title": "OS Kernel Structure",
+    "type": "image",
+    "path": "data/images/os_kernel.png",
+    "description": "Operating system kernel architecture showing layers and system calls."
+  },
+  {
+    "title": "IoT Architecture",
+    "type": "image",
+    "path": "data/images/iot_system.png",
+    "description": "IoT architecture including sensors, gateway, cloud and applications."
+  },
+  {
+    "title": "Pointers in C Memory",
+    "type": "image",
+    "path": "data/images/pointer_visualization.png",
+    "description": "Memory diagram explaining pointers in C programming, addresses and dereferencing."
+  }
+]

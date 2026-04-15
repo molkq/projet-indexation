@@ -1,0 +1,132 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8fafc;
+    margin: 0;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #1e293b;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* SEARCH BAR */
+form {
+    margin-bottom: 30px;
+}
+
+input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+select, button {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 10px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* RESULTS */
+#results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #0f172a;
+}
+
+/* IMAGE */
+.preview {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* BADGES */
+.scores {
+    margin-top: 10px;
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-right: 5px;
+    color: white;
+}
+
+.ai {
+    background: #3b82f6;
+}
+
+.kw {
+    background: #f97316;
+}
+
+/* TYPE TAG */
+.type-tag {
+    display: inline-block;
+    font-size: 12px;
+    background: #e2e8f0;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* LINK */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: #10b981;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.card a:hover {
+    background: #059669;
+}

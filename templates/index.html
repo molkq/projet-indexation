@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Search IA</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> Smart Student Helper</h1>
+    <p class="subtitle">Search smarter with AI + Keywords</p>
+
+    <form id="searchForm">
+        <input type="text" name="query" placeholder="Rechercher..." required>
+
+        <select name="type">
+            <option value="">Tous</option>
+            <option value="pdf">PDF</option>
+            <option value="image">Images</option>
+        </select>
+
+        <button type="submit">Search</button>
+    </form>
+
+    <div id="results"></div>
+</div>
+
+<script>
+document.getElementById("searchForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    const response = await fetch("/search", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await response.json();
+
+    const results = data.files || data; // ✅ sécurité
+    const container = document.getElementById("results");
+
+    container.innerHTML = "";
+
+    if (!results || results.length === 0) {
+        container.innerHTML = "<p>No results found 😢</p>";
+        return;
+    }
+
+    results.forEach(r => {
+        const card = document.createElement("div");
+        card.className = "card";
+
+        let preview = "";
+        if (r.type === "image") {
+            preview = `<img src="/file?path=${r.path}" class="preview">`;
+        }
+
+        card.innerHTML = `
+            <h3>${r.title}</h3>
+            ${preview}
+
+            <span class="type-tag">${r.type}</span>
+
+            <div class="scores">
+                <span class="badge ai">AI: ${r.ai_score}</span>
+                <span class="badge kw">KW: ${r.kw_score}</span>
+            </div>
+
+            <a href="/file?path=${r.path}" target="_blank">Open</a>
+        `;
+
+        container.appendChild(card);
+    });
+});
+</script>
+
+</body>
+</html>
